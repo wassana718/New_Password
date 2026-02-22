@@ -23,8 +23,6 @@ make sure you devices needed python and pip files to run it.
 you can run it easily on terminal and vs code.
 
 
-
-
 -------------------------------------
 This is AI write:
 
@@ -41,7 +39,7 @@ generate_strong_password() suggests a stronger password using:
 
 Capitalized name input
 
-Random numbers
+Random numbers:
 
 Special characters
 
